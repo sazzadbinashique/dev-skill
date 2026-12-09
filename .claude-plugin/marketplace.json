@@ -1,12 +1,175 @@
 {
   "name": "dev-skill-marketplace",
-  "owner": { "name": "Sazzad Bin Ashique" },
-  "description": "Personal engineering skill library for Claude Code.",
+  "owner": {
+    "name": "Sazzad Bin Ashique",
+    "url": "https://github.com/sazzadbinashique"
+  },
+  "description": "Engineering skills for Laravel/PHP, JavaScript, React/Next.js, Vue/Nuxt, Tailwind, MySQL, Redis, Docker, Nginx and CI/CD. Install everything (dev-skill) or one skill at a time.",
   "plugins": [
     {
       "name": "dev-skill",
       "source": "./",
-      "description": "Laravel, JS, React/Next.js, Vue/Nuxt, Tailwind, MySQL, Redis, Docker, Nginx, CI/CD, testing, security and performance skills.",
+      "description": "All 16 skills: the master software-engineering workflow plus every stack skill.",
+      "category": "development"
+    },
+    {
+      "name": "software-engineering",
+      "source": "./skills/software-engineering",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Master workflow (inspect → plan → test → implement → verify) that routes to the stack skills.",
+      "category": "development"
+    },
+    {
+      "name": "api-design",
+      "source": "./skills/api-design",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "REST API design: status codes, errors, pagination, Sanctum auth, versioning, API clients.",
+      "category": "development"
+    },
+    {
+      "name": "docker",
+      "source": "./skills/docker",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Docker & Compose: multi-stage builds, security, templates for Laravel, Next.js and Nuxt.",
+      "category": "development"
+    },
+    {
+      "name": "github-actions",
+      "source": "./skills/github-actions",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "GitHub Actions CI/CD: pipelines, caching, service containers, deploys, workflow security.",
+      "category": "development"
+    },
+    {
+      "name": "javascript",
+      "source": "./skills/javascript",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Modern JavaScript & Node.js (JS over TS, JSDoc types), async patterns, tooling, supply-chain safety.",
+      "category": "development"
+    },
+    {
+      "name": "laravel",
+      "source": "./skills/laravel",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Laravel & PHP: thin controllers, Form Requests, actions, Eloquent, queues, policies, Pest.",
+      "category": "development"
+    },
+    {
+      "name": "linux-nginx",
+      "source": "./skills/linux-nginx",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Linux & Nginx: vhosts, PHP-FPM, TLS, systemd, hardening, zero-downtime deploys.",
+      "category": "development"
+    },
+    {
+      "name": "mysql",
+      "source": "./skills/mysql",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "MySQL 8: schema design, indexing, EXPLAIN, transactions, locking, zero-downtime migrations.",
+      "category": "development"
+    },
+    {
+      "name": "performance-optimization",
+      "source": "./skills/performance-optimization",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Measure-first performance: N+1, indexes, caching, Web Vitals, bundles, load testing.",
+      "category": "development"
+    },
+    {
+      "name": "react-nextjs",
+      "source": "./skills/react-nextjs",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "React 18/19 and Next.js App/Pages Router, Server Components and Actions, caching, testing.",
+      "category": "development"
+    },
+    {
+      "name": "redis",
+      "source": "./skills/redis",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Redis/Valkey: caching, stampede protection, locks, rate limits, queues and Horizon, server config.",
+      "category": "development"
+    },
+    {
+      "name": "refactoring",
+      "source": "./skills/refactoring",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Safe refactoring: characterization tests, smell → refactoring catalog, legacy strategies.",
+      "category": "development"
+    },
+    {
+      "name": "security-hardening",
+      "source": "./skills/security-hardening",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "OWASP-aligned security: auth, IDOR, XSS, CSRF, SSRF, secrets, headers, supply chain.",
+      "category": "development"
+    },
+    {
+      "name": "tailwind-css",
+      "source": "./skills/tailwind-css",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Tailwind CSS v3/v4: tokens, component variants, dark mode, accessibility, upgrades.",
+      "category": "development"
+    },
+    {
+      "name": "tdd-testing",
+      "source": "./skills/tdd-testing",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "TDD and testing: red-green-refactor, bug reproduction, Pest, Vitest, Testing Library, Playwright.",
+      "category": "development"
+    },
+    {
+      "name": "vue-nuxt",
+      "source": "./skills/vue-nuxt",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "description": "Vue 3 script setup, composables, Pinia, Nuxt 3/4 data fetching and Nitro server routes.",
       "category": "development"
     }
   ]

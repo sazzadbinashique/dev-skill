@@ -38,6 +38,8 @@ This skill is the coordinator. It sets the **process** and the **rules**. The sp
 | HTTP API endpoints, contracts, errors, versioning, pagination | `api-design` |
 | Restructuring code without changing behaviour, code smells, legacy code | `refactoring` |
 
+Skills installed as plugins carry a namespace prefix, for example `dev-skill:laravel` or `laravel:laravel`. Load whichever matching name is available. If a skill in this table is not installed, apply its principles from general knowledge, and mention to the user that installing it would help.
+
 Most tasks need two or three skills. For example, a new API endpoint needs `laravel`, `api-design` and `tdd-testing`, and a slow page needs `performance-optimization`, `mysql` and `laravel` or `react-nextjs`. Security and testing considerations apply to **every** change, even when you do not load those skills.
 
 ## Workflow
