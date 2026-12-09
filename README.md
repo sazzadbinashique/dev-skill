@@ -6,6 +6,24 @@ A master `software-engineering` skill sets the workflow (inspect → plan → te
 
 This repo works three ways: as a **Claude Code plugin marketplace** (install from git), as a **personal skill install** and as a **project skill install**.
 
+## Quick start
+
+Requires [Claude Code](https://code.claude.com). Run in any terminal:
+
+```bash
+claude plugin marketplace add sazzadbinashique/dev-skill
+claude plugin install dev-skill@dev-skill-marketplace
+```
+
+Inside a Claude Code session, the equivalents are:
+
+```text
+/plugin marketplace add sazzadbinashique/dev-skill
+/plugin install dev-skill@dev-skill-marketplace
+```
+
+Restart Claude Code. The skills then trigger automatically, or you can call one explicitly, for example `/dev-skill:software-engineering build a password reset flow`.
+
 ## Skills
 
 | Skill | Use it for |
@@ -46,17 +64,17 @@ dev-skill/
 One-time setup: push this repo to GitHub (see "Publishing" below). Then, on any machine:
 
 ```bash
-claude plugin marketplace add <github-user>/dev-skill
+claude plugin marketplace add sazzadbinashique/dev-skill
 claude plugin install dev-skill@dev-skill-marketplace            # user scope: all your projects
 ```
 
-Inside a Claude Code session, the equivalents are `/plugin marketplace add <github-user>/dev-skill` and `/plugin install dev-skill@dev-skill-marketplace`.
+Inside a Claude Code session, the equivalents are `/plugin marketplace add sazzadbinashique/dev-skill` and `/plugin install dev-skill@dev-skill-marketplace`.
 
 #### Add the plugin to one project (shared with the team through git)
 
 ```bash
 cd C:\laragon\www\my-project
-claude plugin marketplace add <github-user>/dev-skill --scope project
+claude plugin marketplace add sazzadbinashique/dev-skill --scope project
 claude plugin install dev-skill@dev-skill-marketplace --scope project
 git add .claude/settings.json && git commit -m "chore: enable dev-skill Claude plugin"
 ```
@@ -66,13 +84,13 @@ These commands write the following into the project's `.claude/settings.json`:
 ```json
 {
   "extraKnownMarketplaces": {
-    "dev-skill-marketplace": { "source": { "source": "github", "repo": "<github-user>/dev-skill" } }
+    "dev-skill-marketplace": { "source": { "source": "github", "repo": "sazzadbinashique/dev-skill" } }
   },
   "enabledPlugins": { "dev-skill@dev-skill-marketplace": true }
 }
 ```
 
-Each teammate trusts the folder when Claude Code asks, then runs `claude plugin install dev-skill@dev-skill-marketplace --scope project` once per clone. For a **private** repo, each teammate needs their own GitHub access (SSH key or `gh auth login`), because no token is stored in settings.
+Each teammate trusts the folder when Claude Code asks, then runs `claude plugin install dev-skill@dev-skill-marketplace --scope project` once per clone.
 
 Plugin skills are namespaced, for example `/dev-skill:laravel` and `/dev-skill:software-engineering`.
 
@@ -149,11 +167,10 @@ For any non-trivial coding task, follow the software-engineering skill workflow 
 
 To add a new skill, create `skills/<new-name>/SKILL.md` and add it to the routing table in `skills/software-engineering/SKILL.md`.
 
-## Publishing to GitHub
+## Contributing
 
-```bash
-git remote add origin git@github.com:<github-user>/dev-skill.git
-git push -u origin main
-```
+Issues and pull requests are welcome. Keep skills stack-accurate (cite the official docs for version-specific APIs), production-ready and free of unnecessary dependencies. Run `claude plugin validate .` before opening a PR.
 
-Use a private repo if the skills should stay internal. Plugin installs work with private repos when the machine has GitHub access.
+## License
+
+[MIT](LICENSE)
