@@ -1,0 +1,13 @@
+{
+  "name": "dev-skill-marketplace",
+  "owner": { "name": "Sazzad Bin Ashique" },
+  "description": "Personal engineering skill library for Claude Code.",
+  "plugins": [
+    {
+      "name": "dev-skill",
+      "source": "./",
+      "description": "Laravel, JS, React/Next.js, Vue/Nuxt, Tailwind, MySQL, Redis, Docker, Nginx, CI/CD, testing, security and performance skills.",
+      "category": "development"
+    }
+  ]
+}

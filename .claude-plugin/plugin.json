@@ -1,0 +1,6 @@
+{
+  "name": "dev-skill",
+  "description": "Professional software-engineering skills for Laravel/PHP, JavaScript, React/Next.js, Vue/Nuxt, Tailwind, MySQL, Redis, Docker, Linux/Nginx and GitHub Actions, coordinated by a master software-engineering workflow.",
+  "author": { "name": "Sazzad Bin Ashique" },
+  "keywords": ["laravel", "php", "javascript", "react", "nextjs", "vue", "nuxt", "tailwind", "mysql", "redis", "docker", "nginx", "github-actions", "tdd", "security"]
+}
